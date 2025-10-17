@@ -1,0 +1,6 @@
+services:
+  idasllmsecopsworkshop:
+    image: idasllmsecopsworkshop
+    build:
+      context: .
+      dockerfile: ./Dockerfile
